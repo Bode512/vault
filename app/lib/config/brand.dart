@@ -1,0 +1,1 @@
+const brandName = 'Menta Vault';

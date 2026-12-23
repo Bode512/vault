@@ -1,0 +1,13 @@
+Backup Fotos
+============
+
+This project is a derivative work based on LocalSend:
+  https://github.com/localsend/localsend
+  Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Original LocalSend copyright notices and attributions are preserved.
+
+Additional components introduced in Backup Fotos:
+- BFV1 chunked AEAD encrypted vault (AES-256-GCM + HKDF-SHA256).
+- Authenticated localhost HTTP Range streaming server for private MP4 playback.
+- Integrated private multimedia gallery UI for encrypted photos and videos.
